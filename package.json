@@ -1,0 +1,33 @@
+{
+  "name": "tiny-kv-raftlog",
+  "version": "1.0.0",
+  "description": "Embedded persistent key-value storage engine backed by an append-only Write-Ahead Log (WAL) with CRC32 checksums, TTL expiry, atomic log compaction, and crash recovery.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "tiny-kv": "./src/cli.ts"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "demo": "node src/cli.ts demo"
+  },
+  "keywords": [
+    "kv-store",
+    "wal",
+    "write-ahead-log",
+    "storage-engine",
+    "crc32",
+    "ttl",
+    "compaction",
+    "crash-recovery",
+    "typescript"
+  ],
+  "author": "Myat Min Khaung",
+  "license": "MIT"
+}
